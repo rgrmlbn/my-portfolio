@@ -3,6 +3,7 @@ import internfloPreview from "../../assets/images/projects/internflo/internflopr
 import dentalPreview from "../../assets/images/projects/dentalcare/dentalprev.png";
 import portfolioPreview from "../../assets/images/projects/portfolio/portfolioprev.png";
 import roomancePreview from "../../assets/images/projects/roomance/roomanceprev.png";
+import pimsPreview from "../../assets/images/projects/pims/pimsprev.png";
 import {
   FaGithub,
   FaReact,
@@ -20,14 +21,16 @@ import {
   SiRedis,
   SiJsonwebtokens,
   SiTailwindcss,
+  SiCloudinary,
 } from "react-icons/si";
- 
+
 const projects = [
   {
     image: dentalPreview,
     alt: "Dental Appointment System Preview",
     title: "DentalCare — Dental Appointment System",
-    description: "Dental appointment system that enables clinics to manage patient records, schedule appointments, and streamline operations. It features secure online booking for patients, with every appointment delivered straight to the clinic.",
+    description:
+      "Dental appointment system that enables clinics to manage patient records, schedule appointments, and streamline operations. It features secure online booking for patients, with every appointment delivered straight to the clinic.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
@@ -39,12 +42,34 @@ const projects = [
     ],
     demoUrl: "https://dentalcare-appointment.vercel.app/",
     githubUrl: "https://github.com/rgrmlbn/Dental-Appointment-System",
-    },
+  },
+
+  {
+    image: pimsPreview,
+    alt: "PIMS logo",
+    title: "PIMS — Point of Sale and Inventory Management System",
+    description:
+      "POS and inventory management system for managing products, categories, stock, sales, purchases, and user accounts. It features JWT authentication, role-based permissions, and Cloudinary product image storage, with a React and TypeScript frontend backed by a Spring Boot API.",
+    techStack: [
+      { name: "Spring Boot", icon: SiSpring },
+      { name: "React", icon: FaReact },
+      { name: "MySQL", icon: SiMysql },
+      { name: "Redis", icon: SiRedis },
+      { name: "JWT", icon: SiJsonwebtokens },
+      { name: "Cloudinary", icon: SiCloudinary },
+      { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "Docker", icon: FaDocker },
+    ],
+    demoUrl: "",
+    githubUrl: "https://github.com/rgrmlbn/POS-Inventory-System",
+  },
+
   {
     image: roomancePreview,
     alt: "Roomance Staycation Booking System Preview",
     title: "Roomance — Staycation Booking System",
-    description: "Staycation booking system that enables hosts to manage property listings, handle reservations, and streamline bookings. Hosts list their properties, and guests browse and book them through a responsive, easy-to-use interface.",
+    description:
+      "Staycation booking system that enables hosts to manage property listings, handle reservations, and streamline bookings. Hosts list their properties, and guests browse and book them through a responsive, easy-to-use interface.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
@@ -61,7 +86,8 @@ const projects = [
     image: portfolioPreview,
     alt: "Portfolio Preview",
     title: "Portfolio — Personal Website",
-    description: "Personal portfolio website built to showcase my skills, projects, and experience as a developer. It features a contact form that lets visitors reach out directly, with every submission validated and saved for follow-up.",
+    description:
+      "Personal portfolio website built to showcase my skills, projects, and experience as a developer. It features a contact form that lets visitors reach out directly, with every submission validated and saved for follow-up.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
@@ -76,7 +102,8 @@ const projects = [
     image: internfloPreview,
     alt: "Internflo Preview",
     title: "Internflo — Internship Portal",
-    description: "Internship portal connecting University of Caloocan City students with opportunities that match their courses and skills. It features an OJT Monitoring System for advisors to track internships and help students find roles that fit them.",
+    description:
+      "Internship portal connecting University of Caloocan City students with opportunities that match their courses and skills. It features an OJT Monitoring System for advisors to track internships and help students find roles that fit them.",
     techStack: [
       { name: "HTML5", icon: FaHtml5 },
       { name: "CSS3", icon: FaCss3Alt },
@@ -89,7 +116,7 @@ const projects = [
     githubUrl: "https://github.com/rgrmlbn/Internflo-Capstone-Thesis-",
   },
 ];
- 
+
 function ProjectCard({
   image,
   alt,
@@ -106,16 +133,16 @@ function ProjectCard({
         alt={alt}
         className="block aspect-video w-full cursor-zoom-in object-cover transition-opacity duration-150 hover:opacity-90"
       />
- 
+
       <div className="flex flex-1 flex-col bg-[var(--color-white)] px-5 pb-6 pt-5 md:px-6 md:pb-[1.6rem] md:pt-[1.4rem] ">
         <h3 className="mb-2 font-[var(--font-display)] text-[1.05rem] font-bold text-[var(--color-ink)] md:text-[1.2rem]">
           {title}
         </h3>
- 
+
         <p className="mb-3 text-[0.82rem] leading-[1.6] text-[var(--color-graph)] md:mb-4 md:text-[0.88rem] md:leading-[1.65]">
           {description}
         </p>
- 
+
         <div className="mb-5 flex flex-wrap gap-x-4 gap-y-2 md:mb-[1.2rem]">
           {techStack.map(({ name, icon: Icon }) => (
             <span
@@ -127,7 +154,7 @@ function ProjectCard({
             </span>
           ))}
         </div>
- 
+
         <div className="mt-auto flex gap-3">
           <a
             href={demoUrl}
@@ -138,7 +165,7 @@ function ProjectCard({
             <FaExternalLinkAlt className="shrink-0 text-[0.68rem] md:text-[0.72rem]" />
             View
           </a>
- 
+
           <a
             href={githubUrl}
             target="_blank"
@@ -153,7 +180,7 @@ function ProjectCard({
     </div>
   );
 }
- 
+
 export default function ProjectSection() {
   return (
     <section id="projects" className="bg-[var(--color-taste)] py-16 md:py-24">
@@ -167,7 +194,7 @@ export default function ProjectSection() {
           </h2>
           <div className="mx-auto mt-4 h-[3px] w-30 rounded bg-[var(--color-ink)]" />
         </div>
- 
+
         <div className="grid w-full grid-cols-1 items-stretch gap-6 md:max-w-[1200px] md:mx-auto md:grid-cols-2 md:gap-8 lg:grid-cols-3">
           {projects.map((project) => (
             <ProjectCard key={project.title} {...project} />
