@@ -49,7 +49,7 @@ const projects = [
     alt: "PIMS logo",
     title: "PIMS — Point of Sale and Inventory Management System",
     description:
-      "POS and inventory management system for managing products, categories, stock, sales, purchases, and user accounts. It features JWT authentication, role-based permissions, and Cloudinary product image storage, with a React and TypeScript frontend backed by a Spring Boot API.",
+      "Point-of-sale and inventory system that helps businesses manage products, categories, stock, purchases, sales, and user accounts. It features role-based permissions and cloud-based product images for streamlined daily operations.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
@@ -60,7 +60,7 @@ const projects = [
       { name: "Tailwind CSS", icon: SiTailwindcss },
       { name: "Docker", icon: FaDocker },
     ],
-    demoUrl: "",
+    demoUrl: "https://pims-inventory.vercel.app/",
     githubUrl: "https://github.com/rgrmlbn/POS-Inventory-System",
   },
 
