@@ -25,6 +25,25 @@ import {
 } from "react-icons/si";
 
 const projects = [
+    {
+    image: pimsPreview,
+    alt: "PIMS logo",
+    title: "PIMS — Point of Sale and Inventory Management System",
+    description:
+      "Point-of-sale and inventory system that helps businesses manage products, categories, stock, purchases, sales, and user accounts. It features role-based permissions and cloud-based product images for streamlined daily operations.",
+    techStack: [
+      { name: "Spring Boot", icon: SiSpring },
+      { name: "React", icon: FaReact },
+      { name: "MySQL", icon: SiMysql },
+      { name: "Redis", icon: SiRedis },
+      { name: "JWT", icon: SiJsonwebtokens },
+      { name: "Cloudinary", icon: SiCloudinary },
+      { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "Docker", icon: FaDocker },
+    ],
+    demoUrl: "https://pims-inventory.vercel.app/",
+    githubUrl: "https://github.com/rgrmlbn/POS-Inventory-System",
+  },
   {
     image: dentalPreview,
     alt: "Dental Appointment System Preview",
@@ -44,25 +63,7 @@ const projects = [
     githubUrl: "https://github.com/rgrmlbn/Dental-Appointment-System",
   },
 
-  {
-    image: pimsPreview,
-    alt: "PIMS logo",
-    title: "PIMS — Point of Sale and Inventory Management System",
-    description:
-      "Point-of-sale and inventory system that helps businesses manage products, categories, stock, purchases, sales, and user accounts. It features role-based permissions and cloud-based product images for streamlined daily operations.",
-    techStack: [
-      { name: "Spring Boot", icon: SiSpring },
-      { name: "React", icon: FaReact },
-      { name: "MySQL", icon: SiMysql },
-      { name: "Redis", icon: SiRedis },
-      { name: "JWT", icon: SiJsonwebtokens },
-      { name: "Cloudinary", icon: SiCloudinary },
-      { name: "Tailwind CSS", icon: SiTailwindcss },
-      { name: "Docker", icon: FaDocker },
-    ],
-    demoUrl: "https://pims-inventory.vercel.app/",
-    githubUrl: "https://github.com/rgrmlbn/POS-Inventory-System",
-  },
+
 
   {
     image: roomancePreview,
