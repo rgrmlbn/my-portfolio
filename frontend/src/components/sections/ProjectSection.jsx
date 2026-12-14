@@ -22,6 +22,7 @@ import {
   SiJsonwebtokens,
   SiTailwindcss,
   SiCloudinary,
+  SiResend,
 } from "react-icons/si";
 
 const projects = [
@@ -30,7 +31,7 @@ const projects = [
     alt: "PIMS logo",
     title: "PIMS — Point of Sale and Inventory Management System",
     description:
-      "Point-of-sale and inventory system that helps businesses manage products, categories, stock, purchases, sales, and user accounts. It features role-based permissions and cloud-based product images for streamlined daily operations.",
+      "POS and Inventory Management System that lets staff manage products, categories, stock, sales, purchases, and user accounts, with real-time notifications and exportable reports.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
@@ -49,13 +50,14 @@ const projects = [
     alt: "Dental Appointment System Preview",
     title: "DentalCare — Dental Appointment System",
     description:
-      "Dental appointment system that enables clinics to manage patient records, schedule appointments, and streamline operations. It features secure online booking for patients, with every appointment delivered straight to the clinic.",
+      "Dental Appointment System that lets patients book appointments and clinic staff manage doctor profiles, schedules, and bookings, with automated email notifications.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
       { name: "MySQL", icon: SiMysql },
       { name: "Redis", icon: SiRedis },
       { name: "JWT", icon: SiJsonwebtokens },
+      { name: "Resend", icon: SiResend },
       { name: "Tailwind CSS", icon: SiTailwindcss },
       { name: "Docker", icon: FaDocker },
     ],
@@ -104,7 +106,7 @@ const projects = [
     alt: "Internflo Preview",
     title: "Internflo — Internship Portal",
     description:
-      "Internship portal connecting University of Caloocan City students with opportunities that match their courses and skills. It features an OJT Monitoring System for advisors to track internships and help students find roles that fit them.",
+      "Internship Portal that connects University of Caloocan City students with internships matching their courses and skills, including an OJT Monitoring System for advisors to track student progress.",
     techStack: [
       { name: "HTML5", icon: FaHtml5 },
       { name: "CSS3", icon: FaCss3Alt },
