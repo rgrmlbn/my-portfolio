@@ -13,6 +13,8 @@ import {
   FaHtml5,
   FaCss3Alt,
   FaJs,
+  FaNetworkWired,
+  FaBell,
 } from "react-icons/fa";
 import {
   SiSpring,
@@ -37,6 +39,8 @@ const projects = [
       { name: "React", icon: FaReact },
       { name: "MySQL", icon: SiMysql },
       { name: "Redis", icon: SiRedis },
+      { name: "WebSocket", icon: FaNetworkWired },
+      { name: "STOMP.js", icon: FaBell },
       { name: "JWT", icon: SiJsonwebtokens },
       { name: "Cloudinary", icon: SiCloudinary },
       { name: "Tailwind CSS", icon: SiTailwindcss },

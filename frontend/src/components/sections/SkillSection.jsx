@@ -3,6 +3,10 @@
 import mockitoLogo from "../../assets/mockito-logo.png";
 import assertjLogo from "../../assets/assertj-logo.png";
 import junitLogo from "../../assets/junit-logo.png";
+import tanstackLogo from "../../assets/tanstack-logo.jpg";
+import stompLogo from "../../assets/stomp-logo.png";
+import vbaLogo from "../../assets/vba-logo.png";
+import websocketLogo from "../../assets/websocket-logo.png";
 
 const skillCategories = [
   {
@@ -46,7 +50,7 @@ const skillCategories = [
       },
       {
         name: "VBA",
-        icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualbasic/visualbasic-original.svg",
+        icon: vbaLogo,
         tooltip:
           "A Microsoft programming language used to automate tasks, build macros, and extend functionality within Excel and other Office applications.",
       },
@@ -66,6 +70,24 @@ const skillCategories = [
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
         tooltip:
           "A JavaScript library for creating interactive user interfaces, especially single-page applications using reusable components.",
+      },
+      {
+        name: "WebSocket",
+        icon: websocketLogo,
+        tooltip:
+          "A protocol that enables two-way, real-time communication between a client and server.",
+      },
+      {
+        name: "TanStack Query",
+        icon: tanstackLogo,
+        tooltip:
+          "A library for fetching, caching, and synchronizing server state in JavaScript applications.",
+      },
+      {
+        name: "STOMP.js",
+        icon: stompLogo,
+        tooltip:
+          "A JavaScript client for messaging over STOMP, often used with WebSocket connections.",
       },
       {
         name: "Tailwind CSS",
@@ -95,6 +117,12 @@ const skillCategories = [
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
         tooltip:
           "A NoSQL document database that stores data in flexible, JSON-like documents.",
+      },
+      {
+        name: "Redis",
+        icon: "https://devicons.io/devicons/icons/redis-icon.svg",
+        tooltip:
+          "An in-memory data store commonly used for caching, real-time messaging, and fast data access.",
       },
     ],
   },
