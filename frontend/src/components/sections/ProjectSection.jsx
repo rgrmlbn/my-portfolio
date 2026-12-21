@@ -15,6 +15,7 @@ import {
   FaJs,
   FaNetworkWired,
   FaBell,
+  FaFileAlt,
 } from "react-icons/fa";
 import {
   SiSpring,
@@ -33,11 +34,12 @@ const projects = [
     alt: "PIMS logo",
     title: "PIMS — Point of Sale and Inventory Management System",
     description:
-      "POS and Inventory Management System that lets staff manage products, categories, stock, sales, purchases, and user accounts, with real-time notifications and exportable reports.",
+      "POS and Inventory Management System for managing products, categories, stock, sales, purchases, and user accounts with real-time notifications, barcode generation, cross-device barcode scanning, and exportable reports.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
       { name: "MySQL", icon: SiMysql },
+      { name: "JasperReports", icon: FaFileAlt },
       { name: "Redis", icon: SiRedis },
       { name: "WebSocket", icon: FaNetworkWired },
       { name: "STOMP.js", icon: FaBell },
@@ -54,7 +56,7 @@ const projects = [
     alt: "Dental Appointment System Preview",
     title: "DentalCare — Dental Appointment System",
     description:
-      "Dental Appointment System that lets patients book appointments and clinic staff manage doctor profiles, schedules, and bookings, with automated email notifications.",
+      "Dental appointment platform for patients to book visits and clinic staff to manage doctor profiles, schedules, and bookings, with automated emails to keep patients informed about appointment changes and confirmations.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
@@ -76,7 +78,7 @@ const projects = [
     alt: "Roomance Staycation Booking System Preview",
     title: "Roomance — Staycation Booking System",
     description:
-      "Staycation booking system that enables hosts to manage property listings, handle reservations, and streamline bookings. Hosts list their properties, and guests browse and book them through a responsive, easy-to-use interface.",
+      "Staycation booking platform where hosts manage property listings and reservations while guests discover available stays, compare details, and book online through a responsive interface designed to make planning simple.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
@@ -94,7 +96,7 @@ const projects = [
     alt: "Portfolio Preview",
     title: "Portfolio — Personal Website",
     description:
-      "Personal portfolio website built to showcase my skills, projects, and experience as a developer. It features a contact form that lets visitors reach out directly, with every submission validated and saved for follow-up.",
+      "Personal portfolio website showcasing my development skills, projects, and experience, with a contact form that lets visitors send inquiries directly. Submissions are validated and saved for follow-up with each sender.",
     techStack: [
       { name: "Spring Boot", icon: SiSpring },
       { name: "React", icon: FaReact },
